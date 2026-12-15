@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
-  <img src="wordmark.svg" alt="delwin07 wordmark" width="100%" />
+  <img src="images/wordmark.svg" alt="delwin07 wordmark" width="100%" />
 </p>
 
 <p align="center">
@@ -32,13 +32,13 @@
 
 <table align="center">
 <tr>
-<td align="center" width="110"><a href="#-about"><img src="computer.svg" width="56" alt="About" /></a><br/><sub><b>My Computer</b></sub></td>
-<td align="center" width="110"><a href="#-projects"><img src="folder.svg" width="56" alt="Projects" /></a><br/><sub><b>Projects</b></sub></td>
-<td align="center" width="110"><a href="#-skills"><img src="document.svg" width="56" alt="Skills" /></a><br/><sub><b>Skills.doc</b></sub></td>
-<td align="center" width="110"><a href="#-high-scores"><img src="floppy.svg" width="56" alt="Scores" /></a><br/><sub><b>Scores.sav</b></sub></td>
-<td align="center" width="110"><a href="#-contact"><img src="globe.svg" width="56" alt="Internet" /></a><br/><sub><b>Internet</b></sub></td>
-<td align="center" width="110"><a href="https://github.com/delwin07"><img src="terminal.svg" width="56" alt="Terminal" /></a><br/><sub><b>MS-DOS</b></sub></td>
-<td align="center" width="110"><img src="trash.svg" width="56" alt="Bugs" /><br/><sub><b>Bugs.bin</b></sub></td>
+<td align="center" width="110"><a href="#-about"><img src="images/icons/computer.svg" width="56" alt="About" /></a><br/><sub><b>My Computer</b></sub></td>
+<td align="center" width="110"><a href="#-projects"><img src="images/icons/folder.svg" width="56" alt="Projects" /></a><br/><sub><b>Projects</b></sub></td>
+<td align="center" width="110"><a href="#-skills"><img src="images/icons/document.svg" width="56" alt="Skills" /></a><br/><sub><b>Skills.doc</b></sub></td>
+<td align="center" width="110"><a href="#-high-scores"><img src="images/icons/floppy.svg" width="56" alt="Scores" /></a><br/><sub><b>Scores.sav</b></sub></td>
+<td align="center" width="110"><a href="#-contact"><img src="images/icons/globe.svg" width="56" alt="Internet" /></a><br/><sub><b>Internet</b></sub></td>
+<td align="center" width="110"><a href="https://github.com/delwin07"><img src="images/icons/terminal.svg" width="56" alt="Terminal" /></a><br/><sub><b>MS-DOS</b></sub></td>
+<td align="center" width="110"><img src="images/icons/trash.svg" width="56" alt="Bugs" /><br/><sub><b>Bugs.bin</b></sub></td>
 </tr>
 </table>
 
@@ -60,10 +60,10 @@ status  = ONLINE
 mood    = "caffeinated"
 
 [currently]
-learning = "__________"
-building = "__________"
+learning = "how AI models are built"
+building = "Awareness AI"
 
-; ✏️ a sentence about what you do
+; developer exploring AI agents and building an AI awareness system
 ```
 
 </td>
@@ -75,8 +75,8 @@ building = "__________"
 <delwin07> hey! you made it :)
 <delwin07> i love building things that run
            in the browser and the terminal
-# ✏️ add your own line here
-<delwin07> fun fact: "__________"
+<delwin07> lately i'm deep into AI agents
+<delwin07> fun fact: "i am not procrastinating, i am just in low-power mode"
 * delwin07 is now listening to: lo-fi beats
 * delwin07 has set status: ONLINE
 ```
@@ -92,17 +92,17 @@ building = "__________"
 **🔴🟡🟢 &nbsp;`~$ ls -l projects/`**
 
 <p align="left">
-<img src="https://img.shields.io/badge/STAGE_1--1-COMPLETE-3fb950?style=for-the-badge&labelColor=0d1117" /> &nbsp;<b>Your first project</b> ▸ a short line about it<br/>
+<img src="https://img.shields.io/badge/STAGE_1--1-COMPLETE-3fb950?style=for-the-badge&labelColor=0d1117" /> &nbsp;<b>Chat Analyzer</b> ▸ a tool for analyzing chats<br/>
 <code>██████████</code>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/STAGE_2--1-IN_PROGRESS-e3b341?style=for-the-badge&labelColor=0d1117" /> &nbsp;<b>Your second project</b> ▸ a short line about it<br/>
+<img src="https://img.shields.io/badge/STAGE_2--1-IN_PROGRESS-e3b341?style=for-the-badge&labelColor=0d1117" /> &nbsp;<b>Awareness AI</b> ▸ helps people find opportunities that fit their qualifications<br/>
 <code>██████░░░░</code>
 </p>
 
 <p align="right">
-<img src="https://img.shields.io/badge/STAGE_3--1-LOADING...-ff7b72?style=for-the-badge&labelColor=0d1117" /> &nbsp;<b>Your next big thing</b> ▸ a short line about it<br/>
+<img src="https://img.shields.io/badge/STAGE_3--1-LOADING...-ff7b72?style=for-the-badge&labelColor=0d1117" /> &nbsp;<b>Mazha Model</b> ▸ coming soon<br/>
 <code>██░░░░░░░░</code>
 </p>
 
@@ -148,14 +148,13 @@ building = "__________"
 $ ping delwin07.dev
 PING delwin07 (127.0.0.1): 56 data bytes
 64 bytes from delwin07: icmp_seq=0 ttl=64 time=0.042 ms
-# ✏️ replace with your real links below
-$ echo "github.com/delwin07  ·  your@email.com"
+$ echo "github.com/delwin07  ·  delwin3432@gmail.com"
 ```
 
 <p align="center">
 <a href="https://github.com/delwin07"><img src="https://img.shields.io/badge/GITHUB-delwin07-0d1117?style=for-the-badge&logo=github&logoColor=3fb950&labelColor=30363d" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=30363d" alt="LinkedIn" /></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/E--MAIL-SEND_MAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=ff7b72&labelColor=30363d" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/delwinshibujohn"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=30363d" alt="LinkedIn" /></a>
+<a href="mailto:delwin3432@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-SEND_MAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=ff7b72&labelColor=30363d" alt="Email" /></a>
 </p>
 
 <p align="center">
