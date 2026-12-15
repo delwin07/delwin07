@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
-  <img src="images/wordmark.svg" alt="delwin07 wordmark" width="100%" />
+  <img src="wordmark.svg" alt="delwin07 wordmark" width="100%" />
 </p>
 
 <p align="center">
@@ -32,13 +32,13 @@
 
 <table align="center">
 <tr>
-<td align="center" width="110"><a href="#-about"><img src="images/icons/computer.svg" width="56" alt="About" /></a><br/><sub><b>My Computer</b></sub></td>
-<td align="center" width="110"><a href="#-projects"><img src="images/icons/folder.svg" width="56" alt="Projects" /></a><br/><sub><b>Projects</b></sub></td>
-<td align="center" width="110"><a href="#-skills"><img src="images/icons/document.svg" width="56" alt="Skills" /></a><br/><sub><b>Skills.doc</b></sub></td>
-<td align="center" width="110"><a href="#-high-scores"><img src="images/icons/floppy.svg" width="56" alt="Scores" /></a><br/><sub><b>Scores.sav</b></sub></td>
-<td align="center" width="110"><a href="#-contact"><img src="images/icons/globe.svg" width="56" alt="Internet" /></a><br/><sub><b>Internet</b></sub></td>
-<td align="center" width="110"><a href="https://github.com/delwin07"><img src="images/icons/terminal.svg" width="56" alt="Terminal" /></a><br/><sub><b>MS-DOS</b></sub></td>
-<td align="center" width="110"><img src="images/icons/trash.svg" width="56" alt="Bugs" /><br/><sub><b>Bugs.bin</b></sub></td>
+<td align="center" width="110"><a href="#-about"><img src="computer.svg" width="56" alt="About" /></a><br/><sub><b>My Computer</b></sub></td>
+<td align="center" width="110"><a href="#-projects"><img src="folder.svg" width="56" alt="Projects" /></a><br/><sub><b>Projects</b></sub></td>
+<td align="center" width="110"><a href="#-skills"><img src="document.svg" width="56" alt="Skills" /></a><br/><sub><b>Skills.doc</b></sub></td>
+<td align="center" width="110"><a href="#-high-scores"><img src="floppy.svg" width="56" alt="Scores" /></a><br/><sub><b>Scores.sav</b></sub></td>
+<td align="center" width="110"><a href="#-contact"><img src="globe.svg" width="56" alt="Internet" /></a><br/><sub><b>Internet</b></sub></td>
+<td align="center" width="110"><a href="https://github.com/delwin07"><img src="terminal.svg" width="56" alt="Terminal" /></a><br/><sub><b>MS-DOS</b></sub></td>
+<td align="center" width="110"><img src="trash.svg" width="56" alt="Bugs" /><br/><sub><b>Bugs.bin</b></sub></td>
 </tr>
 </table>
 
