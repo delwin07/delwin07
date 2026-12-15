@@ -2,19 +2,9 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<div align="center">
-<pre>
-delwin07@github:~$ ./wordmark.sh --name
-
- ____  _____ _ __        _____ _   _        ____  _   _ ___ ____  _   _            _  ___  _   _ _   _
-|  _ \| ____| |\ \      / /_ _| \ | |      / ___|| | | |_ _| __ )| | | |          | |/ _ \| | | | \ | |
-| | | |  _| | | \ \ /\ / / | ||  \| |      \___ \| |_| || ||  _ \| | | |       _  | | | | | |_| |  \| |
-| |_| | |___| |__\ V  V /  | || |\  |       ___) |  _  || || |_) | |_| |      | |_| | |_| |  _  | |\  |
-|____/|_____|_____\_/\_/  |___|_| \_|      |____/|_| |_|___|____/ \___/        \___/ \___/|_| |_|_| \_|
-
-delwin07@github:~$ _
-</pre>
-</div>
+<p align="center">
+  <img src="wordmark.svg" alt="Delwin Shibu John wordmark" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=900&color=3FB950&background=0D111700&center=true&vCenter=true&width=760&height=50&lines=delwin07%40github%3A~%24+whoami;delwin07%40github%3A~%24+.%2Fwelcome.sh+--year%3D1997;delwin07%40github%3A~%24+ls+skills%2F;delwin07%40github%3A~%24+echo+%22have+a+radical+day%21%22" alt="Typing" />
